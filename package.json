@@ -1,0 +1,45 @@
+{
+  "name": "solana-test-validator-clone",
+  "version": "0.1.0",
+  "description": "CLI tool to run solana-test-validator with account cloning from config",
+  "main": "dist/cli.js",
+  "bin": {
+    "solana-test-validator-clone": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "link": "npm run build && npm link",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "solana",
+    "test-validator",
+    "clone",
+    "fork",
+    "mainnet",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.2"
+  }
+}
+
+

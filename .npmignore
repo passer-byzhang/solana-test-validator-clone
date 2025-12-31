@@ -1,0 +1,10 @@
+src/
+tsconfig.json
+.gitignore
+.prettierrc
+*.log
+.DS_Store
+node_modules/
+account-snapshots/
+fork-config.json
+
